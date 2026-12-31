@@ -2,9 +2,11 @@
 
 **AI Systems & Open-Source Engineer** building **Python/Rust developer frameworks**, **Model Context Protocol (MCP) tooling**, **fail-closed AI agent harnesses**, and **production RAG platforms**.
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Boopathiraj-6366F1?style=flat-square&logo=vercel&logoColor=white)](https://kiwork-community.vercel.app/@boopathiraj)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Boopathiraj_Thangarasu-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/boopathiraj-thangarasu-442911170/)
 [![Hugging Face](https://img.shields.io/badge/Hugging_Face-boopathiraj-FFD21E?style=flat-square&logo=huggingface&logoColor=black)](https://huggingface.co/boopathiraj)
 [![Medium](https://img.shields.io/badge/Medium-@rajboopathiking-12100E?style=flat-square&logo=medium&logoColor=white)](https://medium.com/@rajboopathiking)
+[![Email](https://img.shields.io/badge/Email-boopathiraj.aideveloper-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:boopathiraj.aideveloper@gmail.com)
 
 ---
 
@@ -30,7 +32,7 @@
 <summary><b>More Published Libraries & Engineering Projects</b></summary>
 
 - [**CodeAgent**](https://github.com/rajboopathiking/CodeAgent) — Multi-provider LLM coding automation agent (`pip install c4agent`)
-- [**ner-data-processor**](https://github.com/rajboopathiking/ner-data-processor) — Dataset preparation toolkit for NER & Coreference Resolution
+- [**ner-data-processor**](https://github.com/rajboopathiking/ner-data-processor) — Dataset preparation toolkit for NER & Coreference Resolution ([PyPI](https://pypi.org/project/ner-data-processor/))
 - [**AI-ChatBot-PostgresMemory-**](https://github.com/rajboopathiking/AI-ChatBot-PostgresMemory-) — Hybrid short-term LangGraph checkpointing + long-term PostgreSQL memory AI agent
 - [**kiwork**](https://github.com/rajboopathiking/kiwork) — Multi-format community learning & portfolio web app (TypeScript, Supabase)
 - [**standbyos**](https://github.com/rajboopathiking/standbyos) — Offline Android StandBy-inspired smart display (Java)
@@ -48,3 +50,10 @@
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 ![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+
+---
+
+### Connect & Reach Out
+- **Portfolio:** [kiwork-community.vercel.app/@boopathiraj](https://kiwork-community.vercel.app/@boopathiraj)
+- **Email:** [boopathiraj.aideveloper@gmail.com](mailto:boopathiraj.aideveloper@gmail.com) · [rajboopathiking@gmail.com](mailto:rajboopathiking@gmail.com)
+- **LinkedIn:** [in/boopathiraj-thangarasu-442911170](https://www.linkedin.com/in/boopathiraj-thangarasu-442911170/)
